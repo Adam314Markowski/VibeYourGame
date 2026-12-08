@@ -6,6 +6,7 @@ import kotlinx.serialization.Serializable
 data class SessionState(
     val active: Boolean = false,
     val pickDay: Int? = null,
+    val pickDate: String? = null,
     val current: String? = null,
     val weight: String = "",
     val sets: List<String> = listOf(""),

@@ -82,4 +82,47 @@
     <string name="music_badge_video">VIDEO</string>
     <string name="music_remove_confirm">Remove track?</string>
     <string name="music_remove">Remove</string>
+
+    <!-- Exercise tab -->
+    <string name="start_eyebrow_today">Today\'s training</string>
+    <string name="start_eyebrow">Training</string>
+    <string name="exercise_section">Exercises</string>
+    <string name="start_rest_day">Rest day. Add exercises in Weekly plan.</string>
+    <string name="start_rest_day_a11y">, rest day</string>
+    <string name="start_button">START</string>
+    <string name="training_weight">Weight</string>
+    <string name="training_weight_placeholder">opt.</string>
+    <string name="training_weight_unit">kg</string>
+    <string name="training_weight_a11y">Exercise weight in kg (optional)</string>
+    <string name="training_set_placeholder">reps / weight</string>
+    <string name="training_set_a11y">Set %1$d reps and weight</string>
+    <string name="training_next_set">Next set</string>
+    <string name="training_next_exercise">Next exercise</string>
+    <string name="training_finish">Finish training</string>
+    <string name="training_up_next">Up next</string>
+    <string name="training_logs">Logs</string>
+    <string name="training_nothing_queued">Nothing queued.</string>
+    <string name="training_logs_empty">Finished exercises show up here.</string>
+    <string name="list_add_exercise">Add exercise</string>
+    <string name="list_move_up">Move up</string>
+    <string name="list_move_down">Move down</string>
+    <string name="list_remove">Remove %1$s</string>
+
+    <!-- Weekly plan -->
+    <string-array name="weekday_plan">
+        <item>MON</item>
+        <item>TUE</item>
+        <item>WED</item>
+        <item>THU</item>
+        <item>FRI</item>
+        <item>SAT</item>
+        <item>SUN</item>
+    </string-array>
+    <string name="plan_rest_day">Rest day</string>
+    <string name="plan_edit">Edit</string>
+    <string name="plan_edit_eyebrow_today">Edit · today</string>
+    <string name="plan_edit_eyebrow">Edit</string>
+    <string name="plan_done">Done</string>
+    <string name="plan_back">Back to weekly plan</string>
+    <string name="plan_editor_rest_day">Rest day.</string>
 </resources>

@@ -88,4 +88,47 @@
     <string name="music_badge_video">WIDEO</string>
     <string name="music_remove_confirm">Usunąć utwór?</string>
     <string name="music_remove">Usuń</string>
+
+    <!-- Exercise tab -->
+    <string name="start_eyebrow_today">Dzisiejszy trening</string>
+    <string name="start_eyebrow">Trening</string>
+    <string name="exercise_section">Ćwiczenia</string>
+    <string name="start_rest_day">Dzień odpoczynku. Dodaj ćwiczenia w planie tygodniowym.</string>
+    <string name="start_rest_day_a11y">, dzień odpoczynku</string>
+    <string name="start_button">START</string>
+    <string name="training_weight">Ciężar</string>
+    <string name="training_weight_placeholder">opc.</string>
+    <string name="training_weight_unit">kg</string>
+    <string name="training_weight_a11y">Ciężar ćwiczenia w kg (opcjonalnie)</string>
+    <string name="training_set_placeholder">powt. / ciężar</string>
+    <string name="training_set_a11y">Seria %1$d: powtórzenia i ciężar</string>
+    <string name="training_next_set">Następna seria</string>
+    <string name="training_next_exercise">Następne ćwiczenie</string>
+    <string name="training_finish">Zakończ trening</string>
+    <string name="training_up_next">Następne</string>
+    <string name="training_logs">Logi</string>
+    <string name="training_nothing_queued">Nic w kolejce.</string>
+    <string name="training_logs_empty">Tu pojawią się ukończone ćwiczenia.</string>
+    <string name="list_add_exercise">Dodaj ćwiczenie</string>
+    <string name="list_move_up">Przesuń w górę</string>
+    <string name="list_move_down">Przesuń w dół</string>
+    <string name="list_remove">Usuń %1$s</string>
+
+    <!-- Plan tygodniowy -->
+    <string-array name="weekday_plan">
+        <item>PON</item>
+        <item>WT</item>
+        <item>ŚR</item>
+        <item>CZW</item>
+        <item>PT</item>
+        <item>SOB</item>
+        <item>NIE</item>
+    </string-array>
+    <string name="plan_rest_day">Dzień odpoczynku</string>
+    <string name="plan_edit">Edytuj</string>
+    <string name="plan_edit_eyebrow_today">Edycja · dziś</string>
+    <string name="plan_edit_eyebrow">Edycja</string>
+    <string name="plan_done">Gotowe</string>
+    <string name="plan_back">Wróć do planu tygodniowego</string>
+    <string name="plan_editor_rest_day">Dzień odpoczynku.</string>
 </resources>
